@@ -199,6 +199,7 @@ Skills that give the agent a modality it did not have.
 - **[Corsair](https://github.com/corsairdev/corsair)** — one integration layer for agents: run your instance, connect the agent, and it reaches every integration **without ever seeing the credentials** — you gate what it may touch.
 - **[DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP)** — terminal, file operations (Excel/PDF/DOCX), diff editing and process control for Claude Desktop or any MCP client.
 - **[aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws)** — official AWS bundle of MCP servers, skills and plugins: build and deploy to AWS without leaving the terminal.
+- **[IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)** — MIT MCP servers (keyless hosted docs at `https://imbawallet.com/mcp/docs` + Ed25519 prepaid spend) that isolate autonomous agent spending to a hard-capped prepaid USD balance for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 digital gift cards, with zero crypto-withdrawal endpoints.
 
 ## Design and UI quality
 
